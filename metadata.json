@@ -1,0 +1,6 @@
+{
+  "name": "Resume Roaster",
+  "description": "An AI-powered application that analyzes your resume and generates a witty, safe, and highly entertaining roast in the style of your favorite comedians.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
